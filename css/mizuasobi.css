@@ -1,0 +1,1095 @@
+@charset "UTF-8";
+ /* CSS Document */
+
+ body{
+   margin: 0;
+ }
+ /* 改行 */
+ .br_sp{
+   display: none;
+ }
+ .mizu_top_pc{
+ display: block;
+ position: relative;
+ }
+ .mizu-top_img{
+ background-image: url("../img/mizu_back_pc.jpg");
+ background-position: center;
+ background-repeat: no-repeat;
+ background-size: cover;
+ width: 100%;
+ height: 900px;
+ object-fit: cover;
+ }
+ .mizu_top_cnt_pc{
+ position: absolute;
+ top: 30%;
+ left: 50%;
+ transform: translate(-50%, -50%);
+ width: 100%;
+ text-align: center;
+ margin: auto;
+ display: block;
+ }
+ .mizu_top_cnt_pc img{
+ width: 900px;
+ }
+ .mizu_top_cnt_pc h2{
+ font-family: "Kosugi Maru", sans-serif;
+ font-weight: bold;
+ font-style: normal;
+ font-size: 26px;
+ line-height: 36px;
+ color: #2589c1;
+ margin-bottom: 15px;
+ }
+
+ /* スクロールボタン */
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400&display=swap');
+
+ .scroll_down{
+ position:absolute;
+ bottom:-30%;
+ right:50%;
+ animation: arrowmove 1s ease-in-out infinite;
+ }
+ .scroll_down a{
+  position: absolute;
+  left: -24px;
+  bottom: 17px;
+  color: #2589c1;
+  font-size: 14px;
+  font-family: 'Josefin Sans', sans-serif;
+  letter-spacing: .2em;
+  writing-mode: vertical-rl;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold
+ }
+ .scroll_down:before {
+    content: "";
+    position: absolute;
+    bottom: 5px;
+    right: -6px;
+    width: 2px;
+    height: 20px;
+    background: #2589c1;
+ transform: skewX(-31deg);
+ }
+ .scroll_down:after{
+  content:"";
+  position: absolute;
+  bottom: 5px;
+  right: 0;
+  width: 2px;
+  height: 85px;
+  background:#2589c1;
+ }
+ /* <!-- 波 --> */
+ .container {
+ display: flex;
+  justify-content: center;
+  align-items: center;
+ }
+ /* <!-- 波の設定 --> */
+svg {
+ height: 390px;
+ width: 99vw;
+  position: absolute;
+ top: 630px;
+  left: 0;
+ }
+ /* 商品紹介について */
+ .intro_pc{
+ background-color: #b5dcf2;
+ margin-top: -20px;
+ display: block;
+ }
+ /* <!-- ふわっと表示 --> */
+ .inview {
+ /* 30px下げる */
+ transform: translateY(30px);
+  /* 要素を透明にする */
+ opacity: 0;
+  /* 2 秒かけて、変化させる */
+ transition: transform 2s, opacity 2s;
+ animation-fill-mode: forwards;
+ }
+ .inview.show {
+  transform: translateY(0);
+ opacity: 1;
+ animation-fill-mode: forwards;
+ }
+ /* 0-1歳児などの画像 */
+ .mizu_img_pc{
+   display: block;
+ }
+  .mizu_img_sp{
+   display: none;
+ }
+
+ /* 0-1歳児 */
+ .mizu_0-1_pc{
+ margin: auto;
+ max-width: 1240px;
+ text-align: center;
+ display: block;
+ position: relative;
+ }
+ .mizu_0-1_cont_pc img{
+ width: 1200px;
+ position: relative;
+ }
+ .mizu_0-1_merch_pc{
+ text-align: left;
+ position: absolute;
+ display: block;
+ top: 75%;
+ left: 50%;
+ color: #5b5b5b;
+ }
+ .mizu_0-1_merch_pc h2{
+ margin: 0;
+ font-size: 23px;
+ font-weight: 500;
+ background-color: unset;
+ }
+ .mizu_0-1_merch_pc p{
+ margin: 0;
+ font-size: 25px;
+ font-weight: bold;
+ margin-top: 5px;
+ }
+ /* 購入ボタン*/
+ .mizu_0-1_btn a,.mizu_2_btn a,.mizu_3_btn a{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ text-decoration: none;
+ gap: 15px;
+ color: #fff;
+ width: 153px;
+ height: 46px;
+ font-weight: 400;
+ border-radius: 100vh;
+transition: 0.5s;
+ font-size: 18px;
+ margin-top: 10px;
+ border: 3px solid #0093d6;
+ cursor: pointer;
+ background-image: radial-gradient(circle at 40% 0, #64bcf9 0%, #64bcf9 
+70%, #0093d6 70%, #0093d6 100%);
+ background-size: 100% 500%;
+ background-repeat: no-repeat;
+ background-position: 70% 0%;
+ transition: all 1.5s;
+ }
+
+ .mizu_0-1_btn a:hover,.mizu_2_btn a:hover,.mizu_3_btn a:hover {
+    background-position: 100% 100%;
+ }
+/* 2歳児 */
+ .mizu_2_pc{
+ margin: auto;
+    max-width: 1240px;
+    text-align: center;
+ display: block;
+    position: relative;
+ }
+ .mizu_2_cont_pc img{
+ width: 1200px;
+    position: relative;
+    margin-top: -18px;
+ }
+ .mizu_2_merch_pc{
+ text-align: left;
+    position: absolute;
+ display: block;
+ top: 67%;
+ left: 62%;
+    color: #5b5b5b;
+ }
+ .mizu_2_merch_pc h2{
+ margin: 0;
+ font-size: 23px;
+    font-weight: 500;
+ background-color: unset;
+ }
+ .mizu_2_merch_pc p{
+ margin: 0;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 5px;
+ }
+ /* 3歳児 */
+ .mizu_3_pc{
+ margin: auto;
+    max-width: 1240px;
+    text-align: center;
+ display: block;
+    position: relative;
+ }
+ .mizu_3_top_cont_pc img{
+ width: 1200px;
+    position: relative;
+    margin-top: -96px;
+ }
+ .mizu_3_top_merch_pc{
+ text-align: left;
+    position: absolute;
+ display: block;
+    top: 79%;
+ left: 61%;
+    color: #5b5b5b;
+ }
+ .mizu_3_top_merch_pc h2{
+ margin: 0;
+ font-size: 23px;
+    font-weight: 500;
+ background-color: unset;
+ }
+ .mizu_3_top_merch_pc p{
+ margin: 0;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 5px;
+ }
+ /* 水遊びクリアボックス2 */
+ .mizu_3_a_pc{
+ margin: auto;
+    max-width: 1240px;
+    text-align: center;
+ display: block;
+    position: relative;
+ }
+ .mizu_3_a_cont_pc img{
+    width: 1200px;
+    position: relative;
+ }
+ .mizu_3_a_merch_pc{
+ text-align: left;
+    position: absolute;
+ display: block;
+    top: 46%;
+ left: 61%;
+    color: #5b5b5b;
+ }
+.mizu_3_a_merch_pc h2{
+ margin: 0;
+ font-size: 23px;
+    font-weight: 500;
+ background-color: unset;
+ }
+ .mizu_3_a_merch_pc p{
+ margin: 0;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 5px;
+ }
+ /* 色水カフェ・どろっぷ */
+ .mizu_3_b_pc{
+ margin: auto;
+    max-width: 1240px;
+    text-align: center;
+ display: block;
+    position: relative;
+ }
+ .mizu_3_b_cont_pc img{
+    width: 1200px;
+    position: relative;
+ }
+ .mizu_3_b_merch_pc{
+ text-align: left;
+    position: absolute;
+ display: block;
+ top: 79%;
+ left: 15%;
+    color: #5b5b5b;
+ }
+ .mizu_3_b_merch_pc h2{
+ margin: 0;
+ font-size: 23px;
+    font-weight: 500;
+ background-color: unset;
+ }
+ .mizu_3_b_merch_pc p{
+ margin: 0;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+ /*わくわく水流しセット */
+.mizu_3_c_pc{
+   display: block;
+}
+ .mizu_f_sp{
+   display: none;
+ }
+ .mizu_3_c_pc{
+ margin: auto;
+    max-width: 1240px;
+    text-align: center;
+ display: block;
+    position: relative;
+ }
+ .mizu_3_c_cont_pc img{
+    width: 1200px;
+    position: relative;
+ }
+ .mizu_3_c_merch_pc{
+ text-align: left;
+    position: absolute;
+ display: block;
+    top: 67%;
+ left: 55%;
+    color: #5b5b5b;
+ }
+ .mizu_3_c_merch_pc h2{
+ margin: 0;
+ font-size: 23px;
+    font-weight: 500;
+ background-color: unset;
+ }
+ .mizu_3_c_merch_pc p{
+ margin: 0;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 5px;
+ color: #5b5b5b;
+    text-decoration: underline;
+ text-decoration-skip-ink: none;
+ }
+ .mizu_3_c_merch_pc a:hover {
+ opacity: 0.7;
+ }
+ /* アンパンマンしゃぼんだま*/
+ .mizu_3_e_pc{
+margin: auto;
+    max-width: 1240px;
+    text-align: center;
+ display: block;
+    position: relative;
+ }
+ .mizu_3_e_cont_pc img{
+    width: 1200px;
+    position: relative;
+ }
+ .mizu_3_e_merch_pc{
+ text-align: left;
+    position: absolute;
+ display: block;
+ top: 62%;
+ left: 57%;
+    color: #5b5b5b;
+ }
+ .mizu_3_e_merch_pc h2{
+ margin: 0;
+ font-size: 23px;
+    font-weight: 500;
+ background-color: unset;
+ }
+ .mizu_3_e_merch_pc p{
+ margin: 0;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 5px;
+ }
+ /* 下部の波 */
+ .container_a {
+    position: relative;
+    background: #b5dcf2;
+ height: 25vh;
+ display: block;
+    margin-top: -2px;
+ }
+ .wave_a {
+  position: absolute;
+  height: 125px;
+  width: 100%;
+  background: #b5dcf2;
+  bottom: 0;
+ }
+ .wave_a::before, .wave_a::after {
+  content: "";
+ display: block;
+  position: absolute;
+  border-radius: 100% 50%;
+ }
+ .wave_a::before {
+    width: 55%;
+    height: 109%;
+    background-color: #fff;
+    right: 0%;
+    top: 66%;
+ }
+ .wave_a::after {
+  width: 55%;
+  height: 100%;
+  background-color: #b5dcf2;
+  left: -1.5%;
+  top: 40%;
+ }
+ /* 掲載商品について */
+ .merch_pc{
+ max-width: 1240px;
+    margin: auto;
+ margin-top: 100px;
+ margin-bottom: 100px;
+ }
+ .merch_title_pc h2{
+ color: #0093d6;
+    font-size: 54px;
+    margin: 0;
+ font-family: "Kosugi Maru", sans-serif;
+    font-weight: bold;
+ font-style: normal;
+    background-color: unset;
+ }
+ .merch_1_cnt_pc ul{
+ display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+ gap: 30px;
+ padding: 0;
+ }
+ .merch_1_cnt_pc ul li{
+ list-style: none;
+ }
+ .merch_1_cnt_pc ul li a{
+ text-decoration: none;
+ }
+ .merch_1_cnt_pc ul li a:hover {
+ opacity: 0.7;
+ }
+ .merch_1_cnt_pc ul li img{
+ width: 220px;
+ }
+ .merch_1_cnt_pc ul li h2{
+    font-size: 16px;
+ color: #333;
+ margin: 0;
+ background-color: unset;
+ }
+ .merch_1_cnt_pc ul li p{
+    font-size: 19px;
+    margin: 0;
+ color: #333;
+    font-weight: bold;
+ margin-top: 3px;
+ }
+
+
+ /* 850px-1200px */
+@media (min-width: 850px) and (max-width: 1200px) {
+body{
+    margin: 0px;
+}
+ /* 改行 */
+ .br_sp{
+   display: block;
+ }
+
+.mizu_top_cnt_pc img{
+   width: 800px;
+}
+.mizu_top_cnt_pc h2{
+   font-size: 26px;
+   line-height: 42px;
+}
+.mizu_0-1_cont_pc,.mizu_2_cont_pc,.mizu_3_top_cont_pc,
+.mizu_3_a_cont_pc,.mizu_3_b_cont_pc,.mizu_3_c_cont_pc,
+.mizu_3_e_cont_pc{
+position: relative;
+}
+
+.mizu_0-1_cont_pc img,.mizu_2_cont_pc img,.mizu_3_top_cont_pc img,
+.mizu_3_a_cont_pc img,.mizu_3_b_cont_pc img,.mizu_3_c_cont_pc img,
+.mizu_3_e_cont_pc img{
+   width: 100%;
+    max-width: 1200px;
+}
+.mizu_0-1_merch_pc,.mizu_2_merch_pc,.mizu_3_top_merch_pc,
+.mizu_3_a_merch_pc,.mizu_3_b_merch_pc,.mizu_3_c_merch_pc,
+.mizu_3_e_merch_pc{
+   left: 50%;
+    transform: translateX(0);
+}
+
+.mizu_0-1_merch_pc{
+   margin-top: -172px;
+}
+.mizu_2_merch_pc{
+   margin-top: -253px;
+   left: 64%;
+}
+.mizu_3_top_merch_pc{
+   margin-top: -134px;
+   left: 67%;
+}
+.mizu_3_a_pc{
+   margin-top: 72px;
+}
+.mizu_3_a_merch_pc{
+   margin-top: -220px;
+   left: 64%;
+}
+.mizu_3_b_merch_pc{
+   margin-top: -115px;
+   left: 10%;
+}
+.mizu_3_c_pc{
+   margin-top: 65px;
+}
+.mizu_3_c_merch_pc{
+   margin-top: -218px;
+   left: 57%;
+}
+.mizu_3_e_pc{
+   margin-top: 80px;
+}
+.mizu_3_e_merch_pc{
+   margin-top: -190px;
+   left: 61%;
+}
+
+.merch_pc{
+   margin-top: 140px;
+   padding: 0px 45px
+}
+.merch_1_cnt_pc ul{
+   grid-template-columns: 1fr 1fr 1fr;
+   margin-top: 30px;
+}
+/*わくわく水流しセット sp版 */
+.mizu_3_c_pc{
+   display: block;
+}
+ .mizu_f_sp{
+   display: none;
+ }
+}
+
+
+ /* 600px-850px */
+@media (min-width: 600px) and (max-width: 850px) {
+body{
+    margin: 0px;
+}
+ /* 改行 */
+ .br_sp{
+   display: block;
+ }
+.mizu-top_img{
+   height: 600px;
+}
+.mizu_top_cnt_pc img{
+   width: 580px;
+}
+.mizu_top_cnt_pc h2{
+   font-size: 18px;
+   line-height: 34px;
+}
+svg{
+   top: 381px;
+}
+.mizu_0-1_cont_pc,.mizu_2_cont_pc,.mizu_3_top_cont_pc,
+.mizu_3_a_cont_pc,.mizu_3_b_cont_pc,.mizu_3_c_cont_pc,
+.mizu_3_e_cont_pc{
+position: relative;
+}
+
+.mizu_0-1_cont_pc img,.mizu_2_cont_pc img,.mizu_3_top_cont_pc img,
+.mizu_3_a_cont_pc img,.mizu_3_b_cont_pc img,.mizu_3_c_cont_pc img,
+.mizu_3_e_cont_pc img{
+   width: 100%;
+    max-width: 850px;
+}
+.mizu_0-1_merch_pc,.mizu_2_merch_pc,.mizu_3_top_merch_pc,
+.mizu_3_a_merch_pc,.mizu_3_b_merch_pc,.mizu_3_c_merch_pc,
+.mizu_3_e_merch_pc{
+   left: 50%;
+    transform: translateX(0);
+}
+.mizu_0-1_merch_pc h2,.mizu_2_merch_pc h2,.mizu_3_top_merch_pc h2,
+.mizu_3_a_merch_pc h2,.mizu_3_b_merch_pc h2,.mizu_3_c_merch_pc h2,
+.mizu_3_e_merch_pc h2{
+   font-size: 16px;
+}
+.mizu_0-1_merch_pc p,.mizu_2_merch_pc p,.mizu_3_top_merch_pc p,
+.mizu_3_a_merch_pc p,.mizu_3_b_merch_pc p,.mizu_3_c_merch_pc p,
+.mizu_3_e_merch_pc p{
+   font-size: 17px;
+   margin-top: 2px;
+}
+.mizu_0-1_btn a,.mizu_2_btn a,.mizu_3_btn a{
+   width: 110px;
+   height: 33px; 
+   font-size: 12px;
+}
+.mizu_0-1_cont_pc{
+   margin-top: 65px;
+}
+
+.mizu_2_merch_pc{
+   left: 64%;
+}
+.mizu_3_pc{
+   margin-top: 50px;
+}
+.mizu_3_top_merch_pc{
+   left: 64%;
+}
+.mizu_3_a_pc{
+   margin-top: 72px;
+}
+.mizu_3_a_merch_pc{
+   left: 63%;
+}
+.mizu_3_b_merch_pc{
+   left: 14%;
+}
+.mizu_3_c_pc{
+   margin-top: 15px;
+}
+.mizu_3_c_merch_pc{
+   left: 56%;
+}
+.mizu_3_e_pc{
+   margin-top: 38px;
+}
+.mizu_3_e_merch_pc{
+   left: 61%;
+}
+
+.merch_pc{
+   margin-top: 140px;
+   padding: 0px 25px
+}
+.merch_title_pc h2{
+   font-size: 40px;
+}
+.merch_1_cnt_pc ul{
+   grid-template-columns: 1fr 1fr;
+   margin-top: 30px;
+}
+/*わくわく水流しセット sp版 */
+.mizu_3_c_pc{
+   display: block;
+}
+ .mizu_f_sp{
+   display: none;
+ }
+}
+
+
+ /* 450px-600px */
+@media (min-width: 450px) and (max-width: 600px) {
+body{
+    margin: 0px;
+}
+ /* 改行 */
+ .br_sp{
+   display: block;
+ }
+  /* 0-1歳児などの画像 */
+ .mizu_img_pc{
+   display: none;
+ }
+  .mizu_img_sp{
+   display: block;
+ }
+.mizu-top_img{
+   height: 600px;
+}
+.mizu_top_cnt_pc img{
+   width: 390px;
+}
+.mizu_top_cnt_pc h2{
+   font-size: 14px;
+   line-height: 27px;
+   margin-bottom: 45px;
+}
+svg{
+   top: 381px;
+}
+.mizu_0-1_cont_pc,.mizu_2_cont_pc,.mizu_3_top_cont_pc,
+.mizu_3_a_cont_pc,.mizu_3_b_cont_pc,.mizu_f_cont_sp,
+.mizu_3_e_cont_pc{
+position: relative;
+}
+
+.mizu_0-1_cont_pc img,.mizu_2_cont_pc img,.mizu_3_top_cont_pc img,
+.mizu_3_a_cont_pc img,.mizu_3_b_cont_pc img,.mizu_f_cont_sp img,
+.mizu_3_e_cont_pc img{
+   width: 100%;
+    max-width: 600px;
+}
+.mizu_0-1_merch_pc,.mizu_2_merch_pc,.mizu_3_top_merch_pc,
+.mizu_3_a_merch_pc,.mizu_3_b_merch_pc,.mizu_3_e_merch_pc,
+.mizu_f_1_merch_sp,.mizu_f_2_merch_sp,.mizu_f_3_merch_sp,
+.mizu_f_4_merch_sp{
+   left: 50%;
+    transform: translateX(0);
+}
+.mizu_0-1_merch_pc h2,.mizu_2_merch_pc h2,.mizu_3_top_merch_pc h2,
+.mizu_3_a_merch_pc h2,.mizu_3_b_merch_pc h2,.mizu_3_c_merch_pc h2,
+.mizu_3_e_merch_pc h2{
+   font-size: 14px;
+}
+.mizu_0-1_merch_pc p,.mizu_2_merch_pc p,.mizu_3_top_merch_pc p,
+.mizu_3_a_merch_pc p,.mizu_3_b_merch_pc p,.mizu_3_c_merch_pc p,
+.mizu_3_e_merch_pc p{
+   font-size: 15px;
+   margin-top: 2px;
+}
+.mizu_0-1_btn a,.mizu_2_btn a,.mizu_3_btn a{
+   width: 100px;
+   height: 33px; 
+   font-size: 11px;
+}
+.mizu_0-1_cont_pc{
+   margin-top: 65px;
+}
+
+.mizu_2_merch_pc{
+   top: 86%;
+   left: 37%;
+}
+.mizu_3_pc{
+   margin-top: 117px;
+}
+.mizu_3_top_merch_pc{
+   top: 85%;
+   left: 55%;
+}
+.mizu_3_a_pc{
+   margin-top: 72px;
+}
+.mizu_3_a_merch_pc{
+   left: 65%;
+}
+.mizu_3_b_merch_pc{
+   top: 85%;
+   left: 64%;
+}
+/*わくわく水流しセット sp版 */
+.mizu_3_c_pc{
+   display: none;
+}
+ .mizu_f_sp{
+   display: block;
+ }
+.mizu_f_sp{
+   margin-top: 25px;
+}
+ /* ①大6・小8本組  */
+ .mizu_f_1_merch_sp{
+ text-align: left;
+    position: absolute;
+ display: block;
+    top: 56%;
+    left: 8%;
+    color: #5b5b5b;
+ }
+ /* ②ロング 4本組 */
+ .mizu_f_2_merch_sp{
+ text-align: left;
+    position: absolute;
+ display: block;
+    top: 56%;
+    left: 43%;
+    color: #5b5b5b;
+ }
+ /* ③ロング 8本組*/
+.mizu_f_3_merch_sp{
+ text-align: left;
+    position: absolute;
+ display: block;
+    top: 56%;
+    left: 70%;
+    color: #5b5b5b;
+ }
+ /* ④ロング用収納袋*/
+ .mizu_f_4_merch_sp{
+ text-align: left;
+    position: absolute;
+ display: block;
+    top: 80%;
+    left: 58%;
+    color: #5b5b5b;
+ }
+ /* 商品名  */
+ .mizu_f_1_merch_sp h2,.mizu_f_2_merch_sp h2,
+ .mizu_f_3_merch_sp h2,.mizu_f_4_merch_sp h2{
+ margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+ background-color: unset;
+ }
+ /*価格  */
+ .mizu_f_1_merch_sp p,.mizu_f_2_merch_sp p,
+ .mizu_f_3_merch_sp p,.mizu_f_4_merch_sp p{
+ margin: 0;
+ font-size: 15px;
+    font-weight: bold;
+ margin-top: 2px;
+ }
+  /* ボタン  */
+ .mizu_btn_sp a{
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    gap: 15px;
+    color: #fff;
+    width: 100px;
+    height: 33px;
+    font-weight: 400;
+    border-radius: 100vh;
+    transition: 0.5s;
+    font-size: 11px;
+    margin-top: 10px;
+    border: 3px solid #0093d6;
+    cursor: pointer;
+    background-image: radial-gradient(circle at 40% 0, #64bcf9 0%, #64bcf9 70%, #0093d6 70%, #0093d6 100%);
+    background-size: 100% 500%;
+    background-repeat: no-repeat;
+    background-position: 70% 0%;
+    transition: all 1.5s;
+ }
+
+
+.mizu_3_c_merch_pc{
+   left: 56%;
+}
+.mizu_3_e_pc{
+   margin-top: 53px;
+}
+.mizu_3_e_merch_pc{
+   left: 62%;
+}
+
+.merch_pc{
+   margin-top: 140px;
+   padding: 0px 25px
+}
+.merch_title_pc h2{
+   font-size: 40px;
+}
+.merch_1_cnt_pc ul{
+   grid-template-columns: 1fr 1fr;
+   margin-top: 30px;
+}
+.merch_1_cnt_pc ul li img{
+   width: 175px;
+}
+}
+
+/* 370px-450px */
+@media (min-width: 370px) and (max-width: 450px) {
+body{
+    margin: 0px;
+}
+ /* 改行 */
+ .br_sp{
+   display: block;
+ }
+  /* 0-1歳児などの画像 */
+ .mizu_img_pc{
+   display: none;
+ }
+  .mizu_img_sp{
+   display: block;
+ }
+.mizu-top_img{
+   height: 600px;
+}
+.mizu_top_cnt_pc img{
+   width: 360px;
+}
+.mizu_top_cnt_pc h2{
+   font-size: 12px;
+   line-height: 24px;
+   margin-bottom: 66px;
+}
+svg{
+   top: 381px;
+}
+.mizu_0-1_cont_pc,.mizu_2_cont_pc,.mizu_3_top_cont_pc,
+.mizu_3_a_cont_pc,.mizu_3_b_cont_pc,.mizu_f_cont_sp,
+.mizu_3_e_cont_pc{
+position: relative;
+}
+
+.mizu_0-1_cont_pc img,.mizu_2_cont_pc img,.mizu_3_top_cont_pc img,
+.mizu_3_a_cont_pc img,.mizu_3_b_cont_pc img,.mizu_f_cont_sp img,
+.mizu_3_e_cont_pc img{
+   width: 100%;
+    max-width: 600px;
+}
+.mizu_0-1_merch_pc,.mizu_2_merch_pc,.mizu_3_top_merch_pc,
+.mizu_3_a_merch_pc,.mizu_3_b_merch_pc,.mizu_3_e_merch_pc,
+.mizu_f_1_merch_sp,.mizu_f_2_merch_sp,.mizu_f_3_merch_sp,
+.mizu_f_4_merch_sp{
+   left: 50%;
+    transform: translateX(0);
+}
+.mizu_0-1_merch_pc h2,.mizu_2_merch_pc h2,.mizu_3_top_merch_pc h2,
+.mizu_3_a_merch_pc h2,.mizu_3_b_merch_pc h2,.mizu_3_c_merch_pc h2,
+.mizu_3_e_merch_pc h2{
+   font-size: 12px;
+}
+.mizu_0-1_merch_pc p,.mizu_2_merch_pc p,.mizu_3_top_merch_pc p,
+.mizu_3_a_merch_pc p,.mizu_3_b_merch_pc p,.mizu_3_c_merch_pc p,
+.mizu_3_e_merch_pc p{
+   font-size: 14px;
+   margin-top: 2px;
+}
+.mizu_0-1_btn a,.mizu_2_btn a,.mizu_3_btn a{
+   width: 83px;
+   height: 30px; 
+   font-size: 10px;
+}
+.mizu_0-1_cont_pc{
+   margin-top: 65px;
+}
+.mizu_2_pc{
+   margin-top: 10px;
+}
+.mizu_2_merch_pc{
+   top: 86%;
+   left: 37%;
+}
+.mizu_3_pc{
+   margin-top: 117px;
+}
+.mizu_3_top_merch_pc{
+   top: 85%;
+   left: 55%;
+}
+.mizu_3_a_pc{
+   margin-top: 72px;
+}
+.mizu_3_a_merch_pc{
+   left: 65%;
+}
+.mizu_3_b_merch_pc{
+   top: 85%;
+   left: 64%;
+}
+/*わくわく水流しセット sp版 */
+.mizu_3_c_pc{
+   display: none;
+}
+ .mizu_f_sp{
+   display: block;
+ }
+.mizu_f_sp{
+   margin-top: 25px;
+}
+ /* ①大6・小8本組  */
+ .mizu_f_1_merch_sp{
+ text-align: left;
+    position: absolute;
+ display: block;
+    top: 55%;
+    left: 8%;
+    color: #5b5b5b;
+ }
+ /* ②ロング 4本組 */
+ .mizu_f_2_merch_sp{
+ text-align: left;
+    position: absolute;
+ display: block;
+    top: 55%;
+    left: 41%;
+    color: #5b5b5b;
+ }
+ /* ③ロング 8本組*/
+.mizu_f_3_merch_sp{
+ text-align: left;
+    position: absolute;
+ display: block;
+    top: 55%;
+    left: 70%;
+    color: #5b5b5b;
+ }
+ /* ④ロング用収納袋*/
+ .mizu_f_4_merch_sp{
+ text-align: left;
+    position: absolute;
+ display: block;
+    top: 80%;
+    left: 58%;
+    color: #5b5b5b;
+ }
+ /* 商品名  */
+ .mizu_f_1_merch_sp h2,.mizu_f_2_merch_sp h2,
+ .mizu_f_3_merch_sp h2,.mizu_f_4_merch_sp h2{
+ margin: 0;
+    font-size: 12px;
+    font-weight: 500;
+ background-color: unset;
+ }
+ /*価格  */
+ .mizu_f_1_merch_sp p,.mizu_f_2_merch_sp p,
+ .mizu_f_3_merch_sp p,.mizu_f_4_merch_sp p{
+ margin: 0;
+ font-size: 14px;
+    font-weight: bold;
+ margin-top: 2px;
+ }
+  /* ボタン  */
+ .mizu_btn_sp a{
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    gap: 15px;
+    color: #fff;
+    width: 83px;
+    height: 30px;
+    font-weight: 400;
+    border-radius: 100vh;
+    transition: 0.5s;
+    font-size: 10px;
+    margin-top: 10px;
+    border: 3px solid #0093d6;
+    cursor: pointer;
+    background-image: radial-gradient(circle at 40% 0, #64bcf9 0%, #64bcf9 70%, #0093d6 70%, #0093d6 100%);
+    background-size: 100% 500%;
+    background-repeat: no-repeat;
+    background-position: 70% 0%;
+    transition: all 1.5s;
+ }
+
+
+.mizu_3_c_merch_pc{
+   left: 56%;
+}
+.mizu_3_e_pc{
+   margin-top: 8px;
+}
+.mizu_3_e_merch_pc{
+   left: 62%;
+}
+.merch_pc{
+   margin-top: 140px;
+   padding: 0px 25px
+}
+.merch_title_pc h2{
+   font-size: 30px;
+}
+.merch_1_cnt_pc ul{
+   grid-template-columns: 1fr 1fr;
+   margin-top: 30px;
+}
+.merch_1_cnt_pc ul li img{
+   width: 140px;
+}
+.merch_1_cnt_pc ul li h2{
+   font-size: 12px;
+}
+.merch_1_cnt_pc ul li p{
+   font-size: 16px;
+}
+}
